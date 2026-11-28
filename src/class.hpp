@@ -111,7 +111,7 @@ namespace broma {
 		template <typename T>
 		static void apply(T& input, Root* root, ScratchData* scratch) {
 			scratch->wip_class.superclasses.push_back(scratch->wip_superclass);
-			scratch->wip_class.attributes.depends.push_back(input.string());
+			scratch->wip_class.attributes.depends.push_back(scratch->wip_superclass.name);
 			scratch->wip_superclass = {};
 		}
 	};
